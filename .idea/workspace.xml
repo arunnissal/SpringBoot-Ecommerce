@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="27f63e20-2e34-48c0-9356-b999dcd87d13" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.994225398324098E-52" />
+      <entry key="MS500" value="5.4915333810791674E-11" />
+      <entry key="S2" value="0.0027321909969931423" />
+      <entry key="S5" value="0.10417023547520313" />
+      <entry key="S10" value="0.406831244272632" />
+      <entry key="S30" value="1.1485765097174836" />
+      <entry key="S60" value="1.6430770288848484" />
+      <entry key="M2" value="2.2803204501977925" />
+      <entry key="M5" value="3.4612999314148007" />
+      <entry key="M10" value="4.568958920440876" />
+      <entry key="M15" value="5.16700267735469" />
+      <entry key="M30" value="5.953510776867555" />
+      <entry key="H1" value="6.438793469788719" />
+      <entry key="H2" value="6.709119085805411" />
+      <entry key="H4" value="6.851884372308511" />
+      <entry key="D1" value="6.9749331688748235" />
+      <entry key="W1" value="6.996409571773643" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000061648618674" />
+      <entry key="S5" value="1.0082407993521878" />
+      <entry key="S10" value="1.090779265162686" />
+      <entry key="S30" value="1.4620356735319242" />
+      <entry key="S60" value="1.8649946366783703" />
+      <entry key="M2" value="2.6745496773595168" />
+      <entry key="M5" value="4.398641142319919" />
+      <entry key="M10" value="5.901724798480985" />
+      <entry key="M15" value="6.680859996110494" />
+      <entry key="M30" value="7.685558127578966" />
+      <entry key="H1" value="8.29760181901947" />
+      <entry key="H2" value="8.636572966307535" />
+      <entry key="H4" value="8.81510383075019" />
+      <entry key="D1" value="8.968730824817502" />
+      <entry key="W1" value="8.995521729495131" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.889342514585091E-5" />
+      <entry key="MS500" value="0.13735677719714853" />
+      <entry key="S2" value="0.6092362888759876" />
+      <entry key="S5" value="0.8805706339072444" />
+      <entry key="S10" value="1.2923087318589401" />
+      <entry key="S30" value="2.4710893074214106" />
+      <entry key="S60" value="3.4102106193516533" />
+      <entry key="M2" value="4.881344753427636" />
+      <entry key="M5" value="7.813237083048772" />
+      <entry key="M10" value="10.441300504128057" />
+      <entry key="M15" value="11.826401649270059" />
+      <entry key="M30" value="13.62719996176738" />
+      <entry key="H1" value="14.730128412766291" />
+      <entry key="H2" value="15.342468462510723" />
+      <entry key="H4" value="15.665352910819422" />
+      <entry key="D1" value="15.943388096067892" />
+      <entry key="W1" value="15.991891804167075" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FDEtvpbtR7nfRrsc6rrkmPbkuL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.OrderApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ProductApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ProjectApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.UserApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Coding/Java FSD/project&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="OrderApplication" value="STOPPED" />
+              <entry key="ProductApplication" value="STOPPED" />
+              <entry key="ProjectApplication" value="STOPPED" />
+              <entry key="UserApplication" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.OrderApplication">
+    <configuration name="OrderApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="order" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.ecommerce.order.OrderApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="product" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.ecommerce.product.ProductApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProjectApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="project" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.project.ProjectApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="user" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.ecommerce.user.UserApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="27f63e20-2e34-48c0-9356-b999dcd87d13" name="Changes" comment="" />
+      <created>1781601457540</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781601457540</updated>
+      <workItem from="1781601458631" duration="3342000" />
+      <workItem from="1781666663834" duration="4995000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
